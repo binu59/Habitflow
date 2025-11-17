@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">HabitFlow</string>
+    <string name="moti_quote">Keep up the great work! 🌟</string>
+    <string name="welcome_text">Welcome to HabitFlow!</string>
+    <string name="sp1_txt">Watch Your habits bloom</string>
+    <string name="sp2_txt">Find balance in every step</string>
+    <string name="water_rem">Set your water reminder interval</string>
+
+
+</resources>
